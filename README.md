@@ -35,7 +35,7 @@ Open to product roles and to relocation.
 
 | When | Role | Highlights |
 |---|---|---|
-| 2021 – 2026 | Co-founder, **Zistre** (Poylaa Super Minds) | 25+ courses, Generative AI features, an AI-powered LMS for 2,000+ students |
+| 2021 – Present | Co-founder, **Zistre** (Poylaa Super Minds) | 25+ courses, Generative AI features, an AI-powered LMS for 2,000+ students |
 | 2015 – 2021 | Co-founder, **Go Digital Lab** | 50+ international clients, $5M+ in tracked client revenue influenced |
 | 2014 – 2015 | Trainee Decision Scientist, **Mu Sigma** | Statistical modelling and exploratory analysis |
 
