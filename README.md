@@ -11,7 +11,7 @@
 
 I'm Neeldeep, **co-founder of Poylaa Super Minds**, based in Bengaluru, India.
 
-I have spent more than ten years building products and companies. I started in data science at Mu Sigma, co-founded Go Digital Lab, then co-founded [Zistre](https://zistre.com), a test-prep platform used by learners in 60+ countries. There I owned the whole journey: acquisition, onboarding, learning, retention, pricing and payments.
+I have spent more than ten years building products and companies. I started in data science at Mu Sigma, co-founded Go Digital Lab, then co-founded [Zistre](https://zistre.com), a test-prep platform under Poylaa Super Minds, used by learners in 60+ countries. There I owned the whole journey: acquisition, onboarding, learning, retention, pricing and payments.
 
 What drives me is education and useful AI: products that help a child learn through play, a job seeker get ready, or a person get a faster, safer answer. I like starting with the smallest honest version, testing it with real people, and letting the evidence decide what comes next.
 
@@ -35,7 +35,7 @@ Open to product roles and to relocation.
 
 | When | Role | Highlights |
 |---|---|---|
-| 2021 – 2026 | Co-founder, **Zistre** | 25+ courses, Generative AI features, an AI-powered LMS for 2,000+ students |
+| 2021 – 2026 | Co-founder, **Zistre** (Poylaa Super Minds) | 25+ courses, Generative AI features, an AI-powered LMS for 2,000+ students |
 | 2015 – 2021 | Co-founder, **Go Digital Lab** | 50+ international clients, $5M+ in tracked client revenue influenced |
 | 2014 – 2015 | Trainee Decision Scientist, **Mu Sigma** | Statistical modelling and exploratory analysis |
 
