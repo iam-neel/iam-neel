@@ -1,10 +1,10 @@
 <p align="center"><img src="banner.svg" alt="Neeldeep Das, Co-founder of Poylaa Super Minds" width="100%"></p>
 
 <p align="center">
-  <a href="https://neeldeepdas.vercel.app/pm-portfolio.html"><img src="https://img.shields.io/badge/Portfolio-312e81?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/neeldeepdas"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://zistre.com"><img src="https://img.shields.io/badge/Zistre-0f766e?style=for-the-badge" alt="Zistre"></a>
-  <img src="https://img.shields.io/badge/Available_for_hire-16a34a?style=for-the-badge" alt="Available for hire">
+  <a href="https://neeldeepdas.vercel.app/pm-portfolio.html"><img src="cards/btn-portfolio.svg" alt="Portfolio" height="40"></a>
+  <a href="https://www.linkedin.com/in/neeldeepdas"><img src="cards/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="https://zistre.com"><img src="cards/btn-zistre.svg" alt="Zistre" height="40"></a>
+  <img src="cards/btn-hire.svg" alt="Available for hire" height="40">
 </p>
 
 ## 👋 About me
@@ -19,57 +19,21 @@ Open to product roles and to relocation.
 
 ## 📊 Zistre in numbers
 
-<table align="center">
-  <tr>
-    <td align="center"><h2>500K+</h2>users</td>
-    <td align="center"><h2>25K+</h2>paying customers</td>
-    <td align="center"><h2>60+</h2>countries</td>
-  </tr>
-</table>
-
-| Payment success | Monthly recurring revenue | Lifetime value | Acquisition cost | 7-day retention |
-|:---:|:---:|:---:|:---:|:---:|
-| **+28 points** | **+22%** | **+30%** | **−30%** | **+32%** |
+<img src="cards/stats.svg" alt="Zistre: 500K+ users, 25K+ paying customers, 60+ countries, +28 pts payment success, +22% monthly revenue, +30% lifetime value, −30% acquisition cost, +32% 7-day retention" width="100%">
 
 ## 🧗 Journey
 
-| When | Role | Highlights |
-|---|---|---|
-| 2021 – Present | Co-founder, **Zistre** (Poylaa Super Minds) | 25+ courses, Generative AI features, an AI-powered LMS for 2,000+ students |
-| 2015 – 2021 | Co-founder, **Go Digital Lab** | 50+ international clients, $5M+ in tracked client revenue influenced |
-| 2014 – 2015 | Trainee Decision Scientist, **Mu Sigma** | Statistical modelling and exploratory analysis |
+<img src="cards/journey.svg" alt="2021 – Present: Zistre · Poylaa Super Minds. Co-founder · 25+ courses, GenAI features, AI-powered LMS. 2015 – 2021: Go Digital Lab. Co-founder · 50+ international clients, $5M+ revenue influenced. 2014 – 2015: Mu Sigma. Trainee Decision Scientist · statistical modelling" width="100%">
 
 ## 🚀 What I'm building
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3>🎓 <a href="https://zistre.com">Zistre</a></h3>Test and job preparation, including <a href="https://toefl.zistre.com">TOEFL prep</a></td>
-    <td width="50%" valign="top"><h3>🎬 <a href="https://vierrastories.com">Vierra</a></h3>Turns company reports, case studies and articles into video stories</td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>🔮 AI Astrologer</h3>An astrology app with a warm, conversational AI guide</td>
-    <td valign="top"><h3>💬 Relay <sup>pilot</sup></h3>Service responses for clinics across voice, web and WhatsApp</td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>🛡️ Cloyh <sup>closed beta</sup></h3>An emotional-support assistant; adversarial testing cut unsafe responses from 12% to under 2%</td>
-    <td valign="top"><h3>🧰 PlutoTools</h3>Free small business tools that run in your browser</td>
-  </tr>
-</table>
+<p align="center"><a href="https://zistre.com"><img src="cards/zistre.svg" alt="Zistre: Test and job preparation, including TOEFL prep" width="49%"></a> <a href="https://vierrastories.com"><img src="cards/vierra.svg" alt="Vierra: Turns reports and articles into video stories" width="49%"></a></p>
+<p align="center"><img src="cards/astro.svg" alt="AI Astrologer: An astrology app with a warm AI guide" width="49%"> <img src="cards/relay.svg" alt="Relay · pilot: Service responses for clinics across voice, web and WhatsApp" width="49%"></p>
+<p align="center"><img src="cards/cloyh.svg" alt="Cloyh · closed beta: Emotional support, with unsafe replies cut from 12% to under 2%" width="49%"> <img src="cards/pluto.svg" alt="PlutoTools: Free small business tools that run in your browser" width="49%"></p>
 
-### More experiments
+### Also tinkering with
 
-| Project | What it does |
-|---|---|
-| 💼 30-Day Interview Reset | A working interview system for job seekers |
-| 🎮 Poylaa | Learning games for kids |
-| 🧠 Super Minds IQ | Reasoning test with a detailed report |
-| 🎞️ ytfactory | Topic in, illustrated video out |
-| 🔢 Token Usage Calculator | Estimates AI token usage |
-| 📈 Zisfi | Market research and backtesting |
-| 🧓 ElCare | Home exercises and brain games for older adults |
-| 🛣️ Mvikas Renewable | Website for Kooch Kavach, a bamboo crash barrier |
-| 📖 Milu | A story-led consumer project |
-| 🗂️ Neel 2050 | My personal second brain |
+<img src="cards/more.svg" alt="Interview Reset, Poylaa games, Super Minds IQ, ytfactory, Token calculator, Zisfi, ElCare, Mvikas Renewable, Milu, Neel 2050" width="100%">
 
 ## 🔁 How I work
 
