@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="20" fill="url(#g)"/>
+  <circle cx="1060" cy="60" r="170" fill="#6366f1" opacity=".18"/>
+  <circle cx="960" cy="270" r="100" fill="#22d3ee" opacity=".12"/>
+  <text x="70" y="125" font-size="68" font-weight="700" fill="#ffffff">Neeldeep Das</text>
+  <text x="72" y="180" font-size="30" fill="#c7d2fe">Product Manager · Founder · AI Builder</text>
+  <text x="72" y="232" font-size="24" fill="#67e8f9">Pricing &amp; payments · Experimentation · Multi-market growth</text>
+</svg>
