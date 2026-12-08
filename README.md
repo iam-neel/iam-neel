@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Neeldeep Das, Co-founder of Poylaa Superminds" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Neeldeep Das, Co-founder of Poylaa Super Minds" width="100%"></p>
 
 <p align="center">
   <a href="https://neeldeepdas.vercel.app/pm-portfolio.html"><img src="https://img.shields.io/badge/Portfolio-312e81?style=for-the-badge" alt="Portfolio"></a>
@@ -9,7 +9,7 @@
 
 ## 👋 About me
 
-I'm Neeldeep, **co-founder of Poylaa Superminds**, based in Bengaluru, India.
+I'm Neeldeep, **co-founder of Poylaa Super Minds**, based in Bengaluru, India.
 
 I have spent more than ten years building products and companies. I started in data science at Mu Sigma, co-founded Go Digital Lab, then co-founded [Zistre](https://zistre.com), a test-prep platform used by learners in 60+ countries. There I owned the whole journey: acquisition, onboarding, learning, retention, pricing and payments.
 
