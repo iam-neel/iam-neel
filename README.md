@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Neeldeep Das: Product Manager, Founder, AI Builder" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Neeldeep Das, Co-founder of Poylaa Superminds" width="100%"></p>
 
 <p align="center">
   <a href="https://neeldeepdas.vercel.app/pm-portfolio.html"><img src="https://img.shields.io/badge/Portfolio-312e81?style=for-the-badge" alt="Portfolio"></a>
@@ -7,7 +7,17 @@
   <img src="https://img.shields.io/badge/Available_for_hire-16a34a?style=for-the-badge" alt="Available for hire">
 </p>
 
-I co-founded **[Zistre](https://zistre.com)** and like taking products from idea to paying customers. I'm based in Bengaluru, India, and **open to product roles**.
+## 👋 About me
+
+I'm Neeldeep, **co-founder of Poylaa Superminds**, based in Bengaluru, India.
+
+I have spent more than ten years building products and companies. I started in data science at Mu Sigma, co-founded Go Digital Lab, then co-founded [Zistre](https://zistre.com), a test-prep platform used by learners in 60+ countries. There I owned the whole journey: acquisition, onboarding, learning, retention, pricing and payments.
+
+What drives me is education and useful AI: products that help a child learn through play, a job seeker get ready, or a person get a faster, safer answer. I like starting with the smallest honest version, testing it with real people, and letting the evidence decide what comes next.
+
+Open to product roles and to relocation.
+
+## 📊 Zistre in numbers
 
 <table align="center">
   <tr>
@@ -16,6 +26,18 @@ I co-founded **[Zistre](https://zistre.com)** and like taking products from idea
     <td align="center"><h2>60+</h2>countries</td>
   </tr>
 </table>
+
+| Payment success | Monthly recurring revenue | Lifetime value | Acquisition cost | 7-day retention |
+|:---:|:---:|:---:|:---:|:---:|
+| **+28 points** | **+22%** | **+30%** | **−30%** | **+32%** |
+
+## 🧗 Journey
+
+| When | Role | Highlights |
+|---|---|---|
+| 2021 – 2026 | Co-founder, **Zistre** | 25+ courses, Generative AI features, an AI-powered LMS for 2,000+ students |
+| 2015 – 2021 | Co-founder, **Go Digital Lab** | 50+ international clients, $5M+ in tracked client revenue influenced |
+| 2014 – 2015 | Trainee Decision Scientist, **Mu Sigma** | Statistical modelling and exploratory analysis |
 
 ## 🚀 What I'm building
 
@@ -29,7 +51,7 @@ I co-founded **[Zistre](https://zistre.com)** and like taking products from idea
     <td valign="top"><h3>💬 Relay <sup>pilot</sup></h3>Service responses for clinics across voice, web and WhatsApp</td>
   </tr>
   <tr>
-    <td valign="top"><h3>🛡️ Cloyh <sup>closed beta</sup></h3>An AI product with a focus on response safety</td>
+    <td valign="top"><h3>🛡️ Cloyh <sup>closed beta</sup></h3>An emotional-support assistant; adversarial testing cut unsafe responses from 12% to under 2%</td>
     <td valign="top"><h3>🧰 PlutoTools</h3>Free small business tools that run in your browser</td>
   </tr>
 </table>
@@ -49,6 +71,18 @@ I co-founded **[Zistre](https://zistre.com)** and like taking products from idea
 | 📖 Milu | A story-led consumer project |
 | 🗂️ Neel 2050 | My personal second brain |
 
+## 🔁 How I work
+
+1. **Frame the outcome.** Why does this deserve to exist?
+2. **Find the constraint.** What is really limiting progress?
+3. **Test small.** What is the smallest honest proof?
+4. **Launch responsibly.** What could break trust?
+5. **Read behaviour.** Then build further, change course or stop.
+
+## 🎓 Education
+
+B.E. Information Technology, MIT College of Engineering, Pune University · Generative AI for Product Managers · AI Agents for Product Leaders · Google Analytics Certified
+
 ## 🧭 Interests
 
 Generative AI · EdTech · Pricing and payments · Growth experiments · Storytelling and video
@@ -62,3 +96,5 @@ Generative AI · EdTech · Pricing and payments · Growth experiments · Storyte
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?logo=cloudflare&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479a1)
+![Mixpanel](https://img.shields.io/badge/Mixpanel-7856ff?logo=mixpanel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1e1e1e?logo=figma)
