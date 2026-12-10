@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Neeldeep Das, Co-founder of Poylaa Super Minds" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Neeldeep Das, product leader and co-founder" width="100%"></p>
 
 <p align="center">
   <a href="https://neeldeepdas.vercel.app/pm-portfolio.html"><img src="cards/btn-portfolio.svg" alt="Portfolio" height="40"></a>
@@ -54,12 +54,12 @@ Generative AI · EdTech · Pricing and payments · Growth experiments · Storyte
 
 ## 🛠️ Toolbox
 
-![React](https://img.shields.io/badge/React-20232a?logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs)
-![Supabase](https://img.shields.io/badge/Supabase-1c1c1c?logo=supabase)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-f38020?logo=cloudflare&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479a1)
-![Mixpanel](https://img.shields.io/badge/Mixpanel-7856ff?logo=mixpanel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1e1e1e?logo=figma)
+![React](https://img.shields.io/badge/React-2F7355?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-235943?logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-163A2C?logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-2F7355?logo=supabase&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-235943?logo=cloudflare&logoColor=white)
+![Python](https://img.shields.io/badge/Python-163A2C?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2F7355)
+![Mixpanel](https://img.shields.io/badge/Mixpanel-235943?logo=mixpanel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-163A2C?logo=figma&logoColor=white)
