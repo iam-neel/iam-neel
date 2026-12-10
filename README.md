@@ -27,15 +27,14 @@ Open to product roles and to relocation.
 
 ## 🚀 What I'm building
 
-<p align="center"><img src="cards/poylaa.svg" alt="Poylaa games: a library of games that help children learn through play" width="49%"> <a href="https://zistre.com"><img src="cards/zistre.svg" alt="Zistre: Test and job preparation, including TOEFL prep" width="49%"></a></p>
-<p align="center"><a href="https://vierrastories.com"><img src="cards/vierra.svg" alt="Vierra: Turns reports and articles into video stories" width="49%"></a> <img src="cards/relay.svg" alt="Relay · pilot: Service responses for clinics across voice, web and WhatsApp" width="49%"></p>
-<p align="center"><img src="cards/cloyh.svg" alt="Cloyh · closed beta: Emotional support, with unsafe replies cut from 12% to under 2%" width="49%"> <img src="cards/pluto.svg" alt="PlutoTools: Free small business tools that run in your browser" width="49%"></p>
+<p align="center"><a href="https://zistre.com"><img src="cards/zistre.svg" alt="Zistre: Test and job preparation, including TOEFL prep" width="49%"></a> <img src="cards/poylaa.svg" alt="Poylaa: a library of 100+ games that help children learn through play" width="49%"></p>
+<p align="center"><a href="https://vierrastories.com"><img src="cards/vierra.svg" alt="Vierra: Turns reports and articles into video stories" width="49%"></a> <img src="cards/pluto.svg" alt="PlutoTools: a library of 150+ tools to help small businesses, running in your browser" width="49%"></p>
 
 ### Also tinkering with
 
-<img src="cards/more.svg" alt="Interview Reset: A 30-day plan that gets job seekers interview-ready. Experiment Planner: Size an A/B test and set the ship rule. Super Minds IQ: A short reasoning test with a detailed report. ytfactory: Turns a topic into a narrated, illustrated video. Token calculator: Estimates how many tokens an AI task uses. Zisfi: Research and backtesting for market ideas. ElCare: Daily exercises and brain games for older adults. Mvikas Renewable: A website for Kooch Kavach, a bamboo crash barrier. Milu: A story-led consumer project. Neel 2050: My second brain for tasks, habits and goals." width="100%">
+<img src="cards/more.svg" alt="Zisfi: Research and backtesting for market ideas. Token calculator: Estimates how many tokens an AI task uses. PM Experiment Planner: Size an A/B test and set the ship rule before launch. Interview Reset: A 30-day plan that gets job seekers interview-ready. Relay · pilot: Service responses for clinics across voice, web and WhatsApp. Cloyh · closed beta: Emotional support, with unsafe replies cut from 12% to under 2%. Super Minds IQ: A short reasoning test with a detailed report. ytfactory: Turns a topic into a narrated, illustrated video. ElCare: Daily exercises and brain games for older adults. Neel 2050: My second brain for tasks, habits and goals." width="100%">
 
-🧪 **[Experiment Planner](https://experiment-planner-pm.vercel.app)** is live: size an A/B test, set the ship rule and write a one-page brief.
+🧪 **[PM Experiment Planner](https://experiment-planner-pm.vercel.app)** is live: size an A/B test, set the ship rule and write a one-page brief.
 
 ## 🔁 How I work
 
