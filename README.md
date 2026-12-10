@@ -35,6 +35,8 @@ Open to product roles and to relocation.
 
 <img src="cards/more.svg" alt="Interview Reset: A 30-day plan that gets job seekers interview-ready. Poylaa games: Browser games that help children learn through play. Super Minds IQ: A short reasoning test with a detailed report. ytfactory: Turns a topic into a narrated, illustrated video. Token calculator: Estimates how many tokens an AI task uses. Zisfi: Research and backtesting for market ideas. ElCare: Daily exercises and brain games for older adults. Mvikas Renewable: A website for Kooch Kavach, a bamboo crash barrier. Milu: A story-led consumer project. Neel 2050: My second brain for tasks, habits and goals." width="100%">
 
+🧪 **[Experiment Planner](https://experiment-planner-pm.vercel.app)** is live: size an A/B test, set the ship rule and write a one-page brief.
+
 ## 🔁 How I work
 
 1. **Frame the outcome.** Why does this deserve to exist?
